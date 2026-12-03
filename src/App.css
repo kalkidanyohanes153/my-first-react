@@ -24,30 +24,28 @@ gap: 15px;
   justify-content:flex-end;
   margin-left: auto;
 }
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 15px;
- 
-}
 .photo-card {
-  width: 100%;
  position: relative;
 
 }
+.gallery{
+   gap: 15px;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+}
 
-.gallery img {
+.photo-card img {
   width: 100%;
   height: 250px;
   object-fit: cover;
   border-radius: 12px;
-  display:block;
+ 
 }
-.favorite-button{
+.favorite-btn{
   position: absolute;
-  top: 3px;
-  right: 5px;
-  z-index: 10;
+  top : 8px;
+  right: 8px;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: center;
