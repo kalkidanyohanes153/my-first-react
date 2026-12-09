@@ -1,14 +1,7 @@
 
-function ImageCard({Hair}){
+function ImageCard({index}){
+const title=[
    
-    const images= [...new Set(
-        Object.keys(
-    import.meta.glob("/public/images/*.{jpg,jpeg,png,webp}")
-  ).map(path => path.replace("/public", ""))
-)];
-
-    const hairs=[
-    {id:1, name:"box braid"},
     {id:2, name:"twist"},
     {id:3, name:"boho"},
     {id:4, name:"box braid"},
@@ -24,19 +17,20 @@ function ImageCard({Hair}){
     {id:15, name:"boho"},
     {id:16, name:"box braid"},
     {id:17, name:"twist"},
-    {id:18, name:"boho"},
 
   ];
-  
-  
-   
-
-
+const currentHair = title[index];
    return (
     <div>
-        <p>hair styles</p>
+    {currentHair && (
+      
+         <p className="image-name">{currentHair.name}</p>
+        )
+    }
+       
+
     </div>
-   )
+   );
 }
 
 export default ImageCard;
