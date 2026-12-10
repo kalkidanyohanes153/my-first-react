@@ -1,9 +1,15 @@
 
 import ImageCard from "../components/HairCard"
-import { useState } from "react";
-
-function Home(){
-   const [favorites,setFavorites]= useState([]);
+import { useState } from "react"
+  export const images= [...new Set(
+        Object.keys(
+    import.meta.glob("/public/images/*.{jpg,jpeg,png,webp}")
+  ).map(path => path.replace("/public", ""))
+)];
+function Home( { favorites, toggleFavorite }){
+ 
+  
+ 
    const [searchQuery, setSearchQuery] = useState("");
   const handleSearch = async(e)=>{
     e,preventDefault();
@@ -24,23 +30,12 @@ function Home(){
     
 
   };
-  const toggleFavorite = (id) => {
-    setFavorites(prev =>
-      prev.includes(id) ? prev.filter(f => f !== id) : [...prev, id]
-    );
-  };
- /*const items=hairs.map((hair,index )=> ({...hair,
-    image: images[index],
-  }));*/
-    const images= [...new Set(
-        Object.keys(
-    import.meta.glob("/public/images/*.{jpg,jpeg,png,webp}")
-  ).map(path => path.replace("/public", ""))
-)];
   
+   
    return (
    
     <div className="home">
+     
       <form onSubmit={handleSearch} className="search-form">
         <input type="text" placeholder=" 🔍︎ Search your style..." className="search-input"
         value={searchQuery} 
