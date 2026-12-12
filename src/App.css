@@ -30,17 +30,8 @@ h1{
 h2{
   color:#301c05;
 }
-.navigation button{
-gap: 15px;
-  color: #7c2705;
-  display: flex;
-  padding:15px 30px;
-  border-radius: 25px;
-  font-size: medium;
-  cursor:pointer;
-  justify-content:flex-end;
-  margin-left: auto;
-}
+
+
 .photo-card {
  position: relative;
 
@@ -76,39 +67,43 @@ gap: 15px;
   font-size: 22px;
   cursor: pointer;
 }
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 20px 40px;
-  background-color: #ee3d72;
+
+.navigation-button{
+  display:flex;
+  margin: 0;
+  padding:0;
+  overflow:hidden;
+  background-color:black;
+
+
+}
+.navigation-button ,nav-link{
+float: right;
 }
 
-.navbar-brand a {
+.navigation-button ,nav-link a {
+  display: block;
+  text-align: center;
   text-decoration: none;
-  color: #333;
-  font-size: 24px;
-  font-weight: bold;
-}
-
-.navbar-links {
-  display: flex;
-  gap: 25px;
-  
-}
-.nav-link{
-   top : 8px;
-  right: 8px;
-  background-color: #7c2705;
-}
-.navbar-links a {
-  text-decoration: none;
-  color: #333;
+  padding: 10px 12px;
+  color:white;
   font-size: 18px;
 }
 
-.navbar-links a:hover {
-  color: hotpink;
+.navigation-button ,nav-link a:hover {
+  color:#111111;
+}
+.nav-link{
+   color: #ccc;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.2s ease;
+}
+.nav-link.active {
+  color: #fff;
+  font-weight: bold;
+  border-bottom: 2px solid #fff;
+  padding-bottom: 4px;
 }
 .search_button{
 width: 100px;

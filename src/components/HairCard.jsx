@@ -1,5 +1,6 @@
-
+import {useHairstylesContext} from "../contexts/HairstylesContext"
 function ImageCard({index}){
+
 const title=[
    
     {id:1, name:"French curl Braid"},
@@ -21,6 +22,9 @@ const title=[
     
 
   ];
+    const {favorites}=useHairstylesContext();
+       const {isFav,addFav,removeFav} = useHairstylesContext()
+       const favorite = isFav(index.id)
 const currentHair = title[index];
    return (
     <div>
